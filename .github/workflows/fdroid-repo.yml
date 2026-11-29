@@ -1,7 +1,5 @@
-# Deploy on the PUBLIC argus-releases repo as .github/workflows/fdroid-repo.yml
-# Builds the own-F-Droid repo from the latest release APK and publishes it
-# under docs/repo/ on main (Pages serves main/docs → repo URL is
-# https://0x8e8fb-p.github.io/argus-releases/repo/).
+# Builds the public F-Droid repository index from the latest Argus release APK
+# and publishes it under docs/repo/ on main (https://0xargusapp.github.io/Argus-TV/repo/).
 name: F-Droid repo
 
 on:
@@ -29,8 +27,7 @@ jobs:
       - name: Fetch latest APK
         run: |
           mkdir -p workdir/repo
-          curl -sL -o workdir/repo/com.nexusblock.apk \
-            https://github.com/0x8e8fb-p/argus-releases/releases/download/latest/argus.apk
+          curl -fsSL -o workdir/repo/com.nexusblock.apk             https://github.com/0xargusapp/Argus-TV/releases/latest/download/Argus-TV.apk
 
       - name: fdroid init + update
         working-directory: workdir
@@ -39,9 +36,9 @@ jobs:
           # init's config.yml ships repo_url/repo_name COMMENTED OUT (defaults
           # come from fdroidserver code) — sed must replace commented lines.
           # Keep the generated keystorepass entries untouched.
-          sed -i 's|^#\?\s*repo_url:.*|repo_url: https://0x8e8fb-p.github.io/argus-releases/repo|' config.yml
+          sed -i 's|^#\?\s*repo_url:.*|repo_url: https://0xargusapp.github.io/Argus-TV/repo|' config.yml
           sed -i 's|^#\?\s*repo_name:.*|repo_name: Argus Releases|' config.yml
-          sed -i 's|^#\?\s*archive_url:.*|archive_url: https://0x8e8fb-p.github.io/argus-releases/repo/archive|' config.yml
+          sed -i 's|^#\?\s*archive_url:.*|archive_url: https://0xargusapp.github.io/Argus-TV/repo/archive|' config.yml
           fdroid update --create-metadata
 
       - name: Publish repo into docs/repo (Pages path)
