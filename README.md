@@ -32,7 +32,7 @@ Block ads and trackers across every app on your TV in about a minute — no root
 - **Direct latest APK:** [`Argus-TV.apk`](https://github.com/0xargusapp/Argus-TV/releases/latest/download/Argus-TV.apk) (or short URL `0xargusapp.github.io/Argus-TV`)
 - **Phone to TV:** Download [`Argus-TV.apk`](https://github.com/0xargusapp/Argus-TV/releases/latest/download/Argus-TV.apk) on your phone and send it to your TV using **Send Files to TV** or **LocalSend**.
 - **Obtainium:** Add `https://github.com/0xargusapp/Argus-TV` with APK filter `Argus-TV\.apk$`.
-- **Verify download:** Compare `sha256sum Argus-TV.apk` against [`argus.apk.sha256`](https://github.com/0xargusapp/Argus-TV/releases/download/latest/argus.apk.sha256).
+- **Verify download:** Download [`argus.apk`](https://github.com/0xargusapp/Argus-TV/releases/latest/download/argus.apk) and compare `sha256sum argus.apk` against [`argus.apk.sha256`](https://github.com/0xargusapp/Argus-TV/releases/download/latest/argus.apk.sha256).
 
 </details>
 
