@@ -16,23 +16,22 @@ Block ads and trackers across every app on your TV in about a minute — no root
 
 ## Quick setup on your TV
 
-[![Downloader Code](https://img.shields.io/badge/Downloader_Code-9835882-ffa328?style=for-the-badge&labelColor=0e0e0c)](https://argus-alpha-dusky.vercel.app/download) [![Download APK](https://img.shields.io/badge/Direct_APK-argus.apk-262621?style=for-the-badge&logo=android&logoColor=ffa328&labelColor=1a1a17)](https://github.com/0xargusapp/Argus-TV/releases/download/latest/argus.apk) [![Latest version](https://img.shields.io/github/v/release/0xargusapp/Argus-TV?style=for-the-badge&label=latest&labelColor=1a1a17&color=262621)](https://github.com/0xargusapp/Argus-TV/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download_APK-Argus--TV.apk-ffa328?style=for-the-badge&logo=android&logoColor=ffa328&labelColor=0e0e0c)](https://github.com/0xargusapp/Argus-TV/releases/latest/download/Argus-TV.apk) [![Latest version](https://img.shields.io/github/v/release/0xargusapp/Argus-TV?style=for-the-badge&label=latest&labelColor=1a1a17&color=262621)](https://github.com/0xargusapp/Argus-TV/releases/latest) [![Web download](https://img.shields.io/badge/Web_Guide-argus.app-262621?style=for-the-badge&labelColor=1a1a17)](https://argus-alpha-dusky.vercel.app/download)
 
 1. **Install Downloader** — Open your TV's app store (Google Play or Amazon Appstore) and install **Downloader by AFTVnews**.
-2. **Enter Downloader code `9835882`** — Open Downloader, type **`9835882`**, and install Argus (allow **Install unknown apps** if prompted).
+2. **Download Argus** — Open Downloader, enter `0xargusapp.github.io/Argus-TV` (or `https://github.com/0xargusapp/Argus-TV/releases/latest/download/Argus-TV.apk`), and allow **Install unknown apps** if prompted.
 3. **Sign in & press Start** — Open Argus, sign in with your phone (scan the QR code or use Tag + PIN), and approve the single connection prompt.
 
 > [!TIP]
-> The same Downloader code (**`9835882`**) keeps working for future releases, and Argus also includes built-in automatic update checks under **Settings**.
+> You can also visit [argus-alpha-dusky.vercel.app/download](https://argus-alpha-dusky.vercel.app/download) for one-tap APK downloads and SHA-256 verification. Once installed, Argus includes built-in update checks under **Settings**.
 
 <details>
-<summary>Other ways to install (direct link, phone transfer, Obtainium, or verify SHA-256)</summary>
+<summary>Other ways to install (phone transfer, Obtainium, or verify SHA-256)</summary>
 
-- **Web page:** Visit [argus-alpha-dusky.vercel.app/download](https://argus-alpha-dusky.vercel.app/download) for the live version, size, and SHA-256 checksum.
-- **Short browser URL:** Enter `0xargusapp.github.io/Argus-TV` or `https://github.com/0xargusapp/Argus-TV/releases/download/latest/argus.apk` in any TV browser or Downloader.
-- **Phone to TV:** Download [`argus.apk`](https://github.com/0xargusapp/Argus-TV/releases/download/latest/argus.apk) on your phone and send it to your TV using **Send Files to TV** or **LocalSend**.
-- **Obtainium:** Add `https://github.com/0xargusapp/Argus-TV` with APK filter `argus\.apk$`.
-- **Verify download:** Compare `sha256sum argus.apk` against [`argus.apk.sha256`](https://github.com/0xargusapp/Argus-TV/releases/download/latest/argus.apk.sha256).
+- **Direct latest APK:** [`Argus-TV.apk`](https://github.com/0xargusapp/Argus-TV/releases/latest/download/Argus-TV.apk) (or [`argus.apk`](https://github.com/0xargusapp/Argus-TV/releases/latest/download/argus.apk))
+- **Phone to TV:** Download [`Argus-TV.apk`](https://github.com/0xargusapp/Argus-TV/releases/latest/download/Argus-TV.apk) on your phone and send it to your TV using **Send Files to TV** or **LocalSend**.
+- **Obtainium:** Add `https://github.com/0xargusapp/Argus-TV` with APK filter `Argus-TV\.apk$`.
+- **Verify download:** Compare `sha256sum Argus-TV.apk` against [`argus.apk.sha256`](https://github.com/0xargusapp/Argus-TV/releases/download/latest/argus.apk.sha256).
 
 </details>
 
@@ -80,7 +79,7 @@ Yes. On first launch, sign in using the QR code from your phone or your Tag + PI
 No. Argus does not collect, store, or sell your browsing history or activity logs. Manage or export your account data anytime at [argus-alpha-dusky.vercel.app](https://argus-alpha-dusky.vercel.app).
 
 ### Why is it not on the Play Store or Amazon Appstore?
-Store policies restrict system-wide ad blockers. Installing with Downloader code **`9835882`** or the direct APK keeps full protection and built-in updates working.
+Store policies restrict system-wide ad blockers. Installing directly from GitHub Releases keeps full protection and built-in updates working.
 
 ### Will I need to uninstall before updating?
 No. Every release is signed with the same key, so updates install cleanly right over the previous version.
